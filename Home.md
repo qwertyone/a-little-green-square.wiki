@@ -1,0 +1,1 @@
+![The Little Green Box](https://files.slack.com/files-pri/T03R8AQ66-F0L83SF1Q/response_time_for_pay_icon.png)
